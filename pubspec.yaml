@@ -1,0 +1,47 @@
+name: foodx_app
+description: A Flutter food delivery app
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_maps_flutter: ^2.6.0
+  geolocator: ^12.0.0
+  geocoding: ^2.1.1
+
+  cupertino_icons: ^1.0.8
+  http: ^1.6.0
+
+  # ✅ Firebase (PERFECT MATCH SET)
+  firebase_core: 2.32.0
+  firebase_auth: 4.20.0
+  cloud_firestore: 4.17.5
+  firebase_storage: 11.7.7
+  firebase_messaging: 14.9.4
+  firebase_analytics: 10.10.7
+
+  # ✅ State Management
+  provider: ^6.1.5+1
+
+  # ✅ Utilities
+  intl: ^0.19.0
+  flutter_local_notifications: ^17.2.4
+  flutter_native_splash: ^2.4.3
+
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/foodx_logo.jpeg
+    - assets/image.jpeg
+    - assets/profile.jpeg
